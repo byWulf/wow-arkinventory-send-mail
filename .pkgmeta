@@ -1,0 +1,8 @@
+package-as: ArkInventoryBarMail
+
+ignore:
+  - AGENTS.md
+  - CLAUDE.md
+
+required-dependencies:
+  - ark-inventory
