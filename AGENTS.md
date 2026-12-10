@@ -34,7 +34,7 @@ There is no automated test setup. Changes are verified in game with `/reload` at
 
 ## Releasing
 
-Published on CurseForge and as GitHub releases. Releases are built by `.github/workflows/release.yml` with the BigWigs packager (`.pkgmeta` sets the folder name, leaves out `AGENTS.md`/`CLAUDE.md` and declares ArkInventory, CurseForge slug `ark-inventory`, as required dependency):
+Published on CurseForge as project `1865572` (https://www.curseforge.com/wow/addons/arkinventory-send-mail) and as GitHub releases. Releases are built by `.github/workflows/release.yml` with the BigWigs packager (`.pkgmeta` sets the folder name, leaves out `AGENTS.md`/`CLAUDE.md` and declares ArkInventory, CurseForge slug `ark-inventory`, as required dependency):
 
 1. Commit and push the changes to `main`.
 2. Tag and push: `git tag -a vX.Y.Z -m "X.Y.Z"` and `git push origin vX.Y.Z` (semantic versioning).
