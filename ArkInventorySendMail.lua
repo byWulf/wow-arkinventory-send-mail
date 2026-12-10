@@ -1,4 +1,4 @@
--- ArkInventory [Bar Mail]
+-- ArkInventory Send Mail
 -- While the mailbox is open, every bar of the ArkInventory bag window gets a mail button
 -- next to its label (labels are shown temporarily if they are hidden). The button opens a
 -- recipient menu (name input plus recent/alt/friend/guild lists); picking a name mails
@@ -70,7 +70,7 @@ local buttons = {} -- [barFrame] = button
 local sending = nil
 
 local function Print(msg)
-	DEFAULT_CHAT_FRAME:AddMessage("|cff33ff99ArkInventory Bar Mail|r: " .. msg)
+	DEFAULT_CHAT_FRAME:AddMessage("|cff33ff99ArkInventory Send Mail|r: " .. msg)
 end
 
 
@@ -384,8 +384,8 @@ end
 -- Recipient menu
 -- ============================================================================
 
-local font = CreateFont("ArkInventoryBarMailFont")
-local hintFont = CreateFont("ArkInventoryBarMailHintFont")
+local font = CreateFont("ArkInventorySendMailFont")
+local hintFont = CreateFont("ArkInventorySendMailHintFont")
 -- Use the font ArkInventory is set to for its windows, so the menu matches the bags.
 local function UpdateMenuFont()
 	local path
@@ -404,7 +404,7 @@ local function UpdateMenuFont()
 end
 UpdateMenuFont()
 
-local menu = CreateFrame("Frame", "ArkInventoryBarMailMenu", UIParent, "BackdropTemplate")
+local menu = CreateFrame("Frame", "ArkInventorySendMailMenu", UIParent, "BackdropTemplate")
 menu:SetFrameStrata("FULLSCREEN_DIALOG")
 menu:SetClampedToScreen(true)
 menu:EnableMouse(true)
@@ -414,7 +414,7 @@ menu:SetBackdrop({ bgFile = "Interface\\Buttons\\WHITE8x8", edgeFile = "Interfac
 menu:SetBackdropColor(0.047, 0.071, 0.071, 0.98)
 menu:SetBackdropBorderColor(0.72, 0.72, 0.72, 1)
 menu:Hide()
-tinsert(UISpecialFrames, "ArkInventoryBarMailMenu")
+tinsert(UISpecialFrames, "ArkInventorySendMailMenu")
 
 menu.entries = {}
 menu.offset = 0
@@ -747,8 +747,8 @@ eventFrame:SetScript("OnEvent", function(self, event, arg1)
 	if event == "ADDON_LOADED" then
 		if arg1 ~= ADDON_NAME then return end
 		self:UnregisterEvent("ADDON_LOADED")
-		ArkInventoryBarMailDB = ArkInventoryBarMailDB or {}
-		DB = ArkInventoryBarMailDB
+		ArkInventorySendMailDB = ArkInventorySendMailDB or {}
+		DB = ArkInventorySendMailDB
 		DB.bars = DB.bars or {}
 		DB.recents = DB.recents or {}
 		if not DB.last then

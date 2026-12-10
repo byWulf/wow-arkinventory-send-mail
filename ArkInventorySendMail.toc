@@ -1,5 +1,5 @@
 ## Interface: 16001
-## Title: ArkInventory [Bar Mail]
+## Title: ArkInventory Send Mail
 ## Notes: At the mailbox, adds a button to every ArkInventory bag bar that mails the whole bar to a contact
 ## Notes-deDE: Fügt am Briefkasten jeder ArkInventory-Taschenleiste einen Button hinzu, der die ganze Leiste an einen Kontakt verschickt
 ## Author: byWulf
@@ -7,6 +7,6 @@
 ## X-License: MIT
 ## IconTexture: Interface\Icons\INV_Letter_15
 ## RequiredDeps: ArkInventory
-## SavedVariables: ArkInventoryBarMailDB
+## SavedVariables: ArkInventorySendMailDB
 
-ArkInventoryBarMail.lua
+ArkInventorySendMail.lua

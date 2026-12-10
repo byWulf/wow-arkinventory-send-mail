@@ -1,4 +1,4 @@
-# ArkInventory [Bar Mail]
+# ArkInventory Send Mail
 
 Mail a whole [ArkInventory](https://www.curseforge.com/wow/addons/ark-inventory) bar to another character with two clicks.
 
@@ -18,16 +18,16 @@ Classic Era and other versions are not supported.
 
 ## Installation
 
-Install it from [CurseForge](https://www.curseforge.com/wow/addons/arkinventory-bar-mail), e.g. with the CurseForge app.
+Install it from [CurseForge](https://www.curseforge.com/wow/addons/arkinventory-send-mail), e.g. with the CurseForge app.
 
-For a manual installation, note that the folder in your AddOns directory **must** be named `ArkInventoryBarMail`, otherwise WoW will not load the addon:
+For a manual installation, note that the folder in your AddOns directory **must** be named `ArkInventorySendMail`, otherwise WoW will not load the addon:
 
 ```bash
 cd "C:/Program Files (x86)/World of Warcraft/_forever_/Interface/AddOns"
-git clone https://github.com/byWulf/wow-arkinventory-bar-mail.git ArkInventoryBarMail
+git clone https://github.com/byWulf/wow-arkinventory-send-mail.git ArkInventorySendMail
 ```
 
-Alternatively, download the ZIP from the [releases](https://github.com/byWulf/wow-arkinventory-bar-mail/releases) and extract it into `Interface/AddOns`.
+Alternatively, download the ZIP from the [releases](https://github.com/byWulf/wow-arkinventory-send-mail/releases) and extract it into `Interface/AddOns`.
 
 Then `/reload` in game.
 

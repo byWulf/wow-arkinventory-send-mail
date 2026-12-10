@@ -1,4 +1,4 @@
-package-as: ArkInventoryBarMail
+package-as: ArkInventorySendMail
 
 ignore:
   - AGENTS.md

@@ -6,10 +6,10 @@ All documentation in this repository (README, AGENTS.md, code comments, commit m
 
 ## Project
 
-WoW addon `ArkInventoryBarMail` ("ArkInventory [Bar Mail]"): while the mailbox is open, every bar of the ArkInventory bag window gets a mail button; it opens a recipient menu and mails every item on that bar to the chosen character.
+WoW addon `ArkInventorySendMail` ("ArkInventory Send Mail"): while the mailbox is open, every bar of the ArkInventory bag window gets a mail button; it opens a recipient menu and mails every item on that bar to the chosen character.
 
-- `ArkInventoryBarMail.toc`: addon manifest, interface `16001` (WoW Forever only, Classic Era is not supported), requires `ArkInventory`, SavedVariables `ArkInventoryBarMailDB` (`bars[barName] = recipient`, `recents[name] = time`, `last`, `restoreStyle`)
-- `ArkInventoryBarMail.lua`:
+- `ArkInventorySendMail.toc`: addon manifest, interface `16001` (WoW Forever only, Classic Era is not supported), requires `ArkInventory`, SavedVariables `ArkInventorySendMailDB` (`bars[barName] = recipient`, `recents[name] = time`, `last`, `restoreStyle`)
+- `ArkInventorySendMail.lua`:
   - **Mailbox detection:** `PLAYER_INTERACTION_MANAGER_FRAME_SHOW/HIDE` with `Enum.PlayerInteractionType.MailInfo` (like TSM and ArkInventory on Forever; `MAIL_SHOW` alone is not reliable there). `MAIL_CLOSED` and `PLAYER_ENTERING_WORLD` also close.
   - **Buttons:** post-hook of `ArkInventory.Frame_Bar_Label` (runs whenever a bar label is laid out), bag location only. Bar frames carry `ARK_Data.loc_id` / `ARK_Data.bar_id` and `frame.Header`; the header's right anchor is shrunk and the button sits to its right. If the bag style hides bar names, `codex.style.bar.name.show` is set to true while the mailbox is open and restored on close (`DB.restoreStyle` survives a disconnect, restored on `PLAYER_LOGIN`). Redraw with `ArkInventory.Frame_Main_Generate(loc, Draw.Recalculate)`.
   - **Bar contents:** `ArkInventory.Codex.GetLocation(bag).workpad.bar[bar_id].item`, compressed stacks expanded via `workpad.compress[stack_id].item`; window ids are mapped with `ArkInventory.API.getBlizzardBagIdFromWindowId`. This is what ArkInventory currently shows, so category priorities apply. Bound items are skipped.
@@ -24,9 +24,9 @@ Do not copy code, textures or fonts from other addons (e.g. TradeSkillMaster, wh
 
 The addon is installed as a plain copy (not a clone) in:
 
-- `C:\Program Files (x86)\World of Warcraft\_forever_\Interface\AddOns\ArkInventoryBarMail`
+- `C:\Program Files (x86)\World of Warcraft\_forever_\Interface\AddOns\ArkInventorySendMail`
 
-After changing the `.toc` or `.lua`, copy them there. The folder name must stay `ArkInventoryBarMail`.
+After changing the `.toc` or `.lua`, copy them there. The folder name must stay `ArkInventorySendMail`.
 
 ## Testing
 
