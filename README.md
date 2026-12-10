@@ -4,6 +4,14 @@ Mail a whole [ArkInventory](https://www.curseforge.com/wow/addons/ark-inventory)
 
 While the mailbox is open, every bar of the ArkInventory bag window gets a small letter button next to its label. Click it, pick a recipient, and everything ArkInventory currently shows on that bar is mailed to that character, 12 items per mail, until the bar is empty. Typical use: a bar like "To the AH" that collects everything you want to sell, mailed to your auction character in one go.
 
+## Why not ArkInventory's own mail action?
+
+ArkInventory can already mail items by itself: you give a category the action "Mail" with a fixed recipient, and it sends those items when you open the mailbox or press a keybinding. This addon is different:
+
+- **Whole bars with several categories.** A bar can hold several categories; one click mails everything on it, without setting up an action for each category.
+- **Pick the recipient comfortably when you send.** Choose from your recent recipients, alts, friends and guild, or type a name. The last recipient is always at the top, so the usual case is two clicks.
+- **Nothing to set up.** No action settings, test mode or quality limit to change first, no keybinding to remember. The button shows up at the mailbox, with how many stacks it will send.
+
 ## Supported game versions
 
 | Version | Interface |
